@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.jkaltenegger.qa.StockUtilityTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.569 s -- in com.jkaltenegger.qa.StockUtilityTest
